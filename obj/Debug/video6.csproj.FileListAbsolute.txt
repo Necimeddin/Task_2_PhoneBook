@@ -1,0 +1,8 @@
+C:\Visual tasks\video6\bin\Debug\video6.exe.config
+C:\Visual tasks\video6\bin\Debug\video6.exe
+C:\Visual tasks\video6\bin\Debug\video6.pdb
+C:\Visual tasks\video6\obj\Debug\video6.csproj.AssemblyReference.cache
+C:\Visual tasks\video6\obj\Debug\video6.csproj.CoreCompileInputs.cache
+C:\Visual tasks\video6\obj\Debug\video6.exe
+C:\Visual tasks\video6\obj\Debug\video6.pdb
+C:\Visual tasks\video6\obj\Debug\video6.exe.config
